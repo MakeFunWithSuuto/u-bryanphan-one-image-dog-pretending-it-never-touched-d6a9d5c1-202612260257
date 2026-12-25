@@ -1,0 +1,7 @@
+{
+  "title": "Cushion? What Cushion?",
+  "entry": "main.py",
+  "output": "/output/entry.png, one 1024x1024 JPEG, about 271 KiB, no words in the picture",
+  "picture": "Editorial-cartoon ink and gouache: a golden retriever sits tall and proud on a green sofa beside a cushion split along its zipper, stuffing heaped across the seat and floor. It gazes up and away with a small smile and whistles, with a puff of stuffing sitting on its head like a hat, a wisp hanging from its mouth and another on its paw.",
+  "method": "Artwork made with an image model; compose.py crops it so the face reads larger and draws three whistled notes in sepia ink; main.py checks size and dimensions and publishes the file."
+}
